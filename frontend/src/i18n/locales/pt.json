@@ -1,0 +1,166 @@
+{
+  "app": {
+    "name": "ShareARide"
+  },
+  "nav": {
+    "communities": "Comunidades",
+    "inbox": "Caixa de entrada",
+    "alerts": "Alertas",
+    "notifications": "Notificações",
+    "profile": "Perfil",
+    "logout": "Sair"
+  },
+  "auth": {
+    "loginTitle": "Bem-vindo ao ShareARide",
+    "loginSubtitle": "Inicie sessão para encontrar ou oferecer uma boleia na sua comunidade.",
+    "loginWithGoogle": "Entrar com o Google",
+    "loginError": "Não foi possível iniciar sessão. Tente novamente."
+  },
+  "common": {
+    "loading": "A carregar...",
+    "error": "Ocorreu um erro.",
+    "retry": "Tentar novamente",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "confirm": "Confirmar",
+    "close": "Fechar",
+    "back": "Voltar",
+    "seeMore": "Ver mais",
+    "language": "Idioma"
+  },
+  "community": {
+    "myCommunities": "As minhas comunidades",
+    "createCommunity": "Criar comunidade",
+    "joinWithCode": "Aderir com código de convite",
+    "browsePublic": "Explorar comunidades públicas",
+    "searchPlaceholder": "Pesquisar comunidades...",
+    "noCommunitiesYet": "Ainda não aderiu a nenhuma comunidade.",
+    "members_one": "{{count}} membro",
+    "members_other": "{{count}} membros",
+    "private": "Privada",
+    "public": "Pública",
+    "inviteCode": "Código de convite",
+    "inviteCodeHelp": "Partilhe este código para que outros possam aderir.",
+    "regenerateInviteCode": "Gerar novo código",
+    "form": {
+      "name": "Nome",
+      "description": "Descrição",
+      "descriptionPlaceholder": "Sobre o que é esta comunidade?",
+      "visibility": "Visibilidade",
+      "create": "Criar comunidade",
+      "creating": "A criar...",
+      "nameRequired": "Por favor, introduza um nome."
+    },
+    "join": {
+      "codePlaceholder": "Introduza o código de convite",
+      "submit": "Aderir",
+      "joining": "A aderir...",
+      "joinPublic": "Aderir à comunidade"
+    },
+    "role": {
+      "OWNER": "Proprietário",
+      "ADMIN": "Administrador",
+      "MEMBER": "Membro"
+    },
+    "postRide": "Publicar uma boleia",
+    "rides": "Boleias disponíveis",
+    "membersTab": "Membros"
+  },
+  "ride": {
+    "from": "De",
+    "to": "Para",
+    "date": "Data",
+    "time": "Hora",
+    "seats": "Lugares",
+    "seatsAvailable_one": "{{count}} lugar disponível",
+    "seatsAvailable_other": "{{count}} lugares disponíveis",
+    "noSeatsLeft": "Lotado",
+    "notes": "Notas",
+    "notesPlaceholder": "Qualquer detalhe que os passageiros devam saber (ponto de encontro, espaço para bagagem, etc.)",
+    "filter": {
+      "origin": "Cidade de origem",
+      "destination": "Cidade de destino",
+      "date": "Data",
+      "clear": "Limpar filtros",
+      "includePast": "Incluir boleias passadas"
+    },
+    "noRidesFound": "Ainda não há boleias que correspondam à sua pesquisa.",
+    "postedBy": "Publicado por {{name}}",
+    "form": {
+      "title": "Publicar uma boleia",
+      "submit": "Publicar boleia",
+      "submitting": "A publicar...",
+      "seatsTotal": "Lugares disponíveis",
+      "cancel": "Cancelar boleia",
+      "cancelConfirm": "Cancelar esta boleia? Os passageiros com lugar reservado serão notificados.",
+      "sameCityError": "A cidade de origem e de destino devem ser diferentes.",
+      "success": "A sua boleia foi publicada."
+    },
+    "status": {
+      "ACTIVE": "Ativa",
+      "CANCELLED": "Cancelada"
+    },
+    "past": "Passada"
+  },
+  "booking": {
+    "requestSeat": "Solicitar um lugar",
+    "seatsRequested": "Lugares solicitados",
+    "messageOptional": "Mensagem (opcional)",
+    "messagePlaceholder": "Algo que o condutor deva saber?",
+    "submit": "Enviar pedido",
+    "submitting": "A enviar...",
+    "fullyBooked": "Esta boleia está lotada.",
+    "yourRequest": "O seu pedido",
+    "status": {
+      "PENDING": "Pendente",
+      "ACCEPTED": "Aceite",
+      "DECLINED": "Recusado",
+      "CANCELLED": "Cancelado"
+    },
+    "viewConversation": "Ver conversa",
+    "cancelRequest": "Cancelar pedido",
+    "requestAgain": "Solicitar novamente",
+    "requestsFromRiders": "Pedidos de passageiros",
+    "noRequestsYet": "Ainda não há pedidos.",
+    "accept": "Aceitar",
+    "decline": "Recusar",
+    "seatsRequestedLabel": "{{count}} lugar(es) solicitado(s)"
+  },
+  "messaging": {
+    "noConversationsYet": "Ainda não há conversas.",
+    "typeMessage": "Escreva uma mensagem...",
+    "send": "Enviar",
+    "backToInbox": "Voltar à caixa de entrada"
+  },
+  "notification": {
+    "empty": "Ainda não há notificações.",
+    "markAllRead": "Marcar todas como lidas",
+    "NEW_MESSAGE": "{{senderName}} enviou-lhe uma mensagem: \"{{preview}}\"",
+    "BOOKING_REQUEST_RECEIVED": "{{requesterName}} solicitou {{seatsRequested}} lugar(es) na sua boleia",
+    "BOOKING_REQUEST_ACCEPTED": "{{driverName}} aceitou o seu pedido",
+    "BOOKING_REQUEST_DECLINED": "{{driverName}} recusou o seu pedido",
+    "NEW_MATCHING_RIDE_OFFER": "Uma nova boleia de {{originCity}} para {{destinationCity}} em {{date}} corresponde ao seu alerta"
+  },
+  "alert": {
+    "title": "Alertas de pesquisa guardados",
+    "subtitle": "Receba uma notificação por email e na aplicação quando uma nova boleia corresponder.",
+    "createAlert": "Criar alerta",
+    "form": {
+      "community": "Comunidade",
+      "origin": "Cidade de origem (opcional)",
+      "destination": "Cidade de destino (opcional)",
+      "date": "Data (opcional)",
+      "submit": "Criar alerta",
+      "submitting": "A criar..."
+    },
+    "noAlertsYet": "Ainda não criou nenhum alerta.",
+    "anyCity": "Qualquer cidade",
+    "anyDate": "Qualquer data",
+    "active": "Ativo",
+    "paused": "Pausado",
+    "pause": "Pausar",
+    "resume": "Retomar",
+    "delete": "Eliminar"
+  }
+}

@@ -1,0 +1,10 @@
+app:
+  jwt:
+    secret: test-secret-key-not-for-production-use-0123456789
+  google:
+    client-id: test-google-client-id
+
+spring:
+  mail:
+    host: localhost
+    port: 1025

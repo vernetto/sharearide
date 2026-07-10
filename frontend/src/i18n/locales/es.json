@@ -1,0 +1,166 @@
+{
+  "app": {
+    "name": "ShareARide"
+  },
+  "nav": {
+    "communities": "Comunidades",
+    "inbox": "Bandeja de entrada",
+    "alerts": "Alertas",
+    "notifications": "Notificaciones",
+    "profile": "Perfil",
+    "logout": "Cerrar sesión"
+  },
+  "auth": {
+    "loginTitle": "Bienvenido a ShareARide",
+    "loginSubtitle": "Inicia sesión para encontrar u ofrecer un viaje en tu comunidad.",
+    "loginWithGoogle": "Iniciar sesión con Google",
+    "loginError": "No se pudo iniciar sesión. Inténtalo de nuevo."
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Algo salió mal.",
+    "retry": "Reintentar",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "confirm": "Confirmar",
+    "close": "Cerrar",
+    "back": "Atrás",
+    "seeMore": "Ver más",
+    "language": "Idioma"
+  },
+  "community": {
+    "myCommunities": "Mis comunidades",
+    "createCommunity": "Crear comunidad",
+    "joinWithCode": "Unirse con código de invitación",
+    "browsePublic": "Explorar comunidades públicas",
+    "searchPlaceholder": "Buscar comunidades...",
+    "noCommunitiesYet": "Todavía no te has unido a ninguna comunidad.",
+    "members_one": "{{count}} miembro",
+    "members_other": "{{count}} miembros",
+    "private": "Privada",
+    "public": "Pública",
+    "inviteCode": "Código de invitación",
+    "inviteCodeHelp": "Comparte este código para que otros puedan unirse.",
+    "regenerateInviteCode": "Regenerar código",
+    "form": {
+      "name": "Nombre",
+      "description": "Descripción",
+      "descriptionPlaceholder": "¿De qué trata esta comunidad?",
+      "visibility": "Visibilidad",
+      "create": "Crear comunidad",
+      "creating": "Creando...",
+      "nameRequired": "Introduce un nombre."
+    },
+    "join": {
+      "codePlaceholder": "Introduce el código de invitación",
+      "submit": "Unirse",
+      "joining": "Uniéndose...",
+      "joinPublic": "Unirse a la comunidad"
+    },
+    "role": {
+      "OWNER": "Propietario",
+      "ADMIN": "Administrador",
+      "MEMBER": "Miembro"
+    },
+    "postRide": "Publicar un viaje",
+    "rides": "Viajes disponibles",
+    "membersTab": "Miembros"
+  },
+  "ride": {
+    "from": "Desde",
+    "to": "Hasta",
+    "date": "Fecha",
+    "time": "Hora",
+    "seats": "Plazas",
+    "seatsAvailable_one": "{{count}} plaza disponible",
+    "seatsAvailable_other": "{{count}} plazas disponibles",
+    "noSeatsLeft": "Completo",
+    "notes": "Notas",
+    "notesPlaceholder": "Cualquier detalle que los pasajeros deban saber (punto de encuentro, espacio para equipaje, etc.)",
+    "filter": {
+      "origin": "Ciudad de origen",
+      "destination": "Ciudad de destino",
+      "date": "Fecha",
+      "clear": "Borrar filtros",
+      "includePast": "Incluir viajes pasados"
+    },
+    "noRidesFound": "Todavía no hay viajes que coincidan con tu búsqueda.",
+    "postedBy": "Publicado por {{name}}",
+    "form": {
+      "title": "Publicar un viaje",
+      "submit": "Publicar viaje",
+      "submitting": "Publicando...",
+      "seatsTotal": "Plazas disponibles",
+      "cancel": "Cancelar viaje",
+      "cancelConfirm": "¿Cancelar este viaje? Se notificará a los pasajeros que hayan reservado plaza.",
+      "sameCityError": "La ciudad de origen y de destino deben ser diferentes.",
+      "success": "Tu viaje ha sido publicado."
+    },
+    "status": {
+      "ACTIVE": "Activo",
+      "CANCELLED": "Cancelado"
+    },
+    "past": "Pasado"
+  },
+  "booking": {
+    "requestSeat": "Solicitar una plaza",
+    "seatsRequested": "Plazas solicitadas",
+    "messageOptional": "Mensaje (opcional)",
+    "messagePlaceholder": "¿Algo que el conductor deba saber?",
+    "submit": "Enviar solicitud",
+    "submitting": "Enviando...",
+    "fullyBooked": "Este viaje está completo.",
+    "yourRequest": "Tu solicitud",
+    "status": {
+      "PENDING": "Pendiente",
+      "ACCEPTED": "Aceptada",
+      "DECLINED": "Rechazada",
+      "CANCELLED": "Cancelada"
+    },
+    "viewConversation": "Ver conversación",
+    "cancelRequest": "Cancelar solicitud",
+    "requestAgain": "Solicitar de nuevo",
+    "requestsFromRiders": "Solicitudes de pasajeros",
+    "noRequestsYet": "Todavía no hay solicitudes.",
+    "accept": "Aceptar",
+    "decline": "Rechazar",
+    "seatsRequestedLabel": "{{count}} plaza(s) solicitada(s)"
+  },
+  "messaging": {
+    "noConversationsYet": "Todavía no hay conversaciones.",
+    "typeMessage": "Escribe un mensaje...",
+    "send": "Enviar",
+    "backToInbox": "Volver a la bandeja de entrada"
+  },
+  "notification": {
+    "empty": "Todavía no hay notificaciones.",
+    "markAllRead": "Marcar todas como leídas",
+    "NEW_MESSAGE": "{{senderName}} te ha enviado un mensaje: \"{{preview}}\"",
+    "BOOKING_REQUEST_RECEIVED": "{{requesterName}} ha solicitado {{seatsRequested}} plaza(s) en tu viaje",
+    "BOOKING_REQUEST_ACCEPTED": "{{driverName}} ha aceptado tu solicitud",
+    "BOOKING_REQUEST_DECLINED": "{{driverName}} ha rechazado tu solicitud",
+    "NEW_MATCHING_RIDE_OFFER": "Un nuevo viaje de {{originCity}} a {{destinationCity}} el {{date}} coincide con tu alerta"
+  },
+  "alert": {
+    "title": "Alertas de búsqueda guardadas",
+    "subtitle": "Recibe una notificación por correo electrónico y en la aplicación cuando un nuevo viaje coincida.",
+    "createAlert": "Crear alerta",
+    "form": {
+      "community": "Comunidad",
+      "origin": "Ciudad de origen (opcional)",
+      "destination": "Ciudad de destino (opcional)",
+      "date": "Fecha (opcional)",
+      "submit": "Crear alerta",
+      "submitting": "Creando..."
+    },
+    "noAlertsYet": "Todavía no has creado ninguna alerta.",
+    "anyCity": "Cualquier ciudad",
+    "anyDate": "Cualquier fecha",
+    "active": "Activa",
+    "paused": "Pausada",
+    "pause": "Pausar",
+    "resume": "Reanudar",
+    "delete": "Eliminar"
+  }
+}

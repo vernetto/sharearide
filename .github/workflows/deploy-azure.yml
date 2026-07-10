@@ -1,0 +1,101 @@
+name: Deploy to Azure
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+
+      - name: Run backend tests
+        working-directory: backend
+        run: mvn -B verify
+
+      # Requires a one-time manual bootstrap: someone runs `terraform apply` locally with their
+      # own Azure credentials once, so this app registration (which Terraform itself creates)
+      # exists before CI can federate into it. See infra/README.md.
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.9"
+
+      - name: Terraform init
+        working-directory: infra/azure
+        run: terraform init
+
+      # ACR must exist before we can push an image into it, and the Container App (applied below)
+      # requires the image to already exist at its configured tag - so on a from-scratch deploy,
+      # ACR has to come first as its own narrow apply.
+      - name: Ensure ACR exists
+        working-directory: infra/azure
+        run: |
+          terraform apply -auto-approve -target=azurerm_container_registry.main \
+            -var="google_client_id=${{ secrets.GOOGLE_CLIENT_ID }}" \
+            -var="acs_from_address=${{ secrets.ACS_FROM_ADDRESS }}" \
+            -var="github_repository=${{ github.repository }}"
+
+      - name: Build and push backend image
+        working-directory: infra/azure
+        run: |
+          REGISTRY=$(terraform output -raw registry_login_server)
+          az acr login --name "${REGISTRY%%.*}"
+          docker build -t "$REGISTRY/${{ vars.PROJECT_NAME || 'sharearide' }}-backend:${{ github.sha }}" \
+            -t "$REGISTRY/${{ vars.PROJECT_NAME || 'sharearide' }}-backend:latest" ../../backend
+          docker push "$REGISTRY/${{ vars.PROJECT_NAME || 'sharearide' }}-backend:${{ github.sha }}"
+          docker push "$REGISTRY/${{ vars.PROJECT_NAME || 'sharearide' }}-backend:latest"
+
+      - name: Terraform apply
+        working-directory: infra/azure
+        run: |
+          terraform apply -auto-approve \
+            -var="google_client_id=${{ secrets.GOOGLE_CLIENT_ID }}" \
+            -var="acs_from_address=${{ secrets.ACS_FROM_ADDRESS }}" \
+            -var="github_repository=${{ github.repository }}" \
+            -var="backend_image_tag=${{ github.sha }}"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Build frontend
+        working-directory: frontend
+        run: |
+          BACKEND_URL=$(cd ../infra/azure && terraform output -raw backend_url)
+          npm ci
+          VITE_API_URL="$BACKEND_URL" VITE_GOOGLE_CLIENT_ID="${{ secrets.GOOGLE_CLIENT_ID }}" npm run build
+
+      - uses: Azure/static-web-apps-deploy@v1
+        with:
+          azure_static_web_apps_api_token: ${{ secrets.AZURE_SWA_DEPLOYMENT_TOKEN }}
+          repo_token: ${{ secrets.GITHUB_TOKEN }}
+          action: upload
+          app_location: frontend/dist
+          skip_app_build: true
+
+      - name: Deployment summary
+        working-directory: infra/azure
+        run: |
+          echo "Backend:  $(terraform output -raw backend_url)"
+          echo "Frontend: $(terraform output -raw frontend_url)"

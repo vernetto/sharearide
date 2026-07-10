@@ -1,0 +1,40 @@
+# Backend (Maven/Java)
+backend/target/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/
+
+# Frontend (Node/Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Terraform
+# .terraform.lock.hcl is intentionally NOT ignored - commit it for reproducible provider
+# versions, especially important since deploy-aws.yml/deploy-azure.yml run `terraform init`
+# fresh on every CI run.
+infra/**/.terraform/
+infra/**/*.tfstate
+infra/**/*.tfstate.*
+infra/**/*.tfplan
+infra/**/crash.log
+infra/**/override.tf
+infra/**/override.tf.json
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+.claude/
+
+# Logs
+*.log

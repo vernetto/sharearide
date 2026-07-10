@@ -1,0 +1,166 @@
+{
+  "app": {
+    "name": "ShareARide"
+  },
+  "nav": {
+    "communities": "Communities",
+    "inbox": "Inbox",
+    "alerts": "Alerts",
+    "notifications": "Notifications",
+    "profile": "Profile",
+    "logout": "Log out"
+  },
+  "auth": {
+    "loginTitle": "Welcome to ShareARide",
+    "loginSubtitle": "Sign in to find or offer a ride within your community.",
+    "loginWithGoogle": "Sign in with Google",
+    "loginError": "We couldn't sign you in. Please try again."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong.",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "close": "Close",
+    "back": "Back",
+    "seeMore": "See more",
+    "language": "Language"
+  },
+  "community": {
+    "myCommunities": "My communities",
+    "createCommunity": "Create community",
+    "joinWithCode": "Join with invite code",
+    "browsePublic": "Browse public communities",
+    "searchPlaceholder": "Search communities...",
+    "noCommunitiesYet": "You haven't joined any community yet.",
+    "members_one": "{{count}} member",
+    "members_other": "{{count}} members",
+    "private": "Private",
+    "public": "Public",
+    "inviteCode": "Invite code",
+    "inviteCodeHelp": "Share this code so others can join.",
+    "regenerateInviteCode": "Regenerate code",
+    "form": {
+      "name": "Name",
+      "description": "Description",
+      "descriptionPlaceholder": "What's this community about?",
+      "visibility": "Visibility",
+      "create": "Create community",
+      "creating": "Creating...",
+      "nameRequired": "Please enter a name."
+    },
+    "join": {
+      "codePlaceholder": "Enter invite code",
+      "submit": "Join",
+      "joining": "Joining...",
+      "joinPublic": "Join community"
+    },
+    "role": {
+      "OWNER": "Owner",
+      "ADMIN": "Admin",
+      "MEMBER": "Member"
+    },
+    "postRide": "Post a ride",
+    "rides": "Ride offers",
+    "membersTab": "Members"
+  },
+  "ride": {
+    "from": "From",
+    "to": "To",
+    "date": "Date",
+    "time": "Time",
+    "seats": "Seats",
+    "seatsAvailable_one": "{{count}} seat available",
+    "seatsAvailable_other": "{{count}} seats available",
+    "noSeatsLeft": "Fully booked",
+    "notes": "Notes",
+    "notesPlaceholder": "Any details riders should know (meeting point, luggage space, etc.)",
+    "filter": {
+      "origin": "Origin city",
+      "destination": "Destination city",
+      "date": "Date",
+      "clear": "Clear filters",
+      "includePast": "Include past rides"
+    },
+    "noRidesFound": "No ride offers match your search yet.",
+    "postedBy": "Posted by {{name}}",
+    "form": {
+      "title": "Post a ride offer",
+      "submit": "Post ride offer",
+      "submitting": "Posting...",
+      "seatsTotal": "Seats available",
+      "cancel": "Cancel ride offer",
+      "cancelConfirm": "Cancel this ride offer? Riders who booked a seat will be notified.",
+      "sameCityError": "Origin and destination must be different cities.",
+      "success": "Your ride offer has been posted."
+    },
+    "status": {
+      "ACTIVE": "Active",
+      "CANCELLED": "Cancelled"
+    },
+    "past": "Past"
+  },
+  "booking": {
+    "requestSeat": "Request a seat",
+    "seatsRequested": "Seats requested",
+    "messageOptional": "Message (optional)",
+    "messagePlaceholder": "Anything the driver should know?",
+    "submit": "Send request",
+    "submitting": "Sending...",
+    "fullyBooked": "This ride is fully booked.",
+    "yourRequest": "Your request",
+    "status": {
+      "PENDING": "Pending",
+      "ACCEPTED": "Accepted",
+      "DECLINED": "Declined",
+      "CANCELLED": "Cancelled"
+    },
+    "viewConversation": "View conversation",
+    "cancelRequest": "Cancel request",
+    "requestAgain": "Request again",
+    "requestsFromRiders": "Requests from riders",
+    "noRequestsYet": "No requests yet.",
+    "accept": "Accept",
+    "decline": "Decline",
+    "seatsRequestedLabel": "{{count}} seat(s) requested"
+  },
+  "messaging": {
+    "noConversationsYet": "No conversations yet.",
+    "typeMessage": "Type a message...",
+    "send": "Send",
+    "backToInbox": "Back to inbox"
+  },
+  "notification": {
+    "empty": "No notifications yet.",
+    "markAllRead": "Mark all as read",
+    "NEW_MESSAGE": "{{senderName}} sent you a message: \"{{preview}}\"",
+    "BOOKING_REQUEST_RECEIVED": "{{requesterName}} requested {{seatsRequested}} seat(s) on your ride",
+    "BOOKING_REQUEST_ACCEPTED": "{{driverName}} accepted your booking request",
+    "BOOKING_REQUEST_DECLINED": "{{driverName}} declined your booking request",
+    "NEW_MATCHING_RIDE_OFFER": "New ride from {{originCity}} to {{destinationCity}} on {{date}} matches your alert"
+  },
+  "alert": {
+    "title": "Saved search alerts",
+    "subtitle": "Get notified by email and in-app when a new ride offer matches.",
+    "createAlert": "Create alert",
+    "form": {
+      "community": "Community",
+      "origin": "Origin city (optional)",
+      "destination": "Destination city (optional)",
+      "date": "Date (optional)",
+      "submit": "Create alert",
+      "submitting": "Creating..."
+    },
+    "noAlertsYet": "You haven't created any alerts yet.",
+    "anyCity": "Any city",
+    "anyDate": "Any date",
+    "active": "Active",
+    "paused": "Paused",
+    "pause": "Pause",
+    "resume": "Resume",
+    "delete": "Delete"
+  }
+}

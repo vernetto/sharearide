@@ -1,0 +1,166 @@
+{
+  "app": {
+    "name": "ShareARide"
+  },
+  "nav": {
+    "communities": "Communautés",
+    "inbox": "Messagerie",
+    "alerts": "Alertes",
+    "notifications": "Notifications",
+    "profile": "Profil",
+    "logout": "Se déconnecter"
+  },
+  "auth": {
+    "loginTitle": "Bienvenue sur ShareARide",
+    "loginSubtitle": "Connectez-vous pour trouver ou proposer un trajet dans votre communauté.",
+    "loginWithGoogle": "Se connecter avec Google",
+    "loginError": "Impossible de vous connecter. Veuillez réessayer."
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue.",
+    "retry": "Réessayer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "confirm": "Confirmer",
+    "close": "Fermer",
+    "back": "Retour",
+    "seeMore": "Voir plus",
+    "language": "Langue"
+  },
+  "community": {
+    "myCommunities": "Mes communautés",
+    "createCommunity": "Créer une communauté",
+    "joinWithCode": "Rejoindre avec un code d'invitation",
+    "browsePublic": "Parcourir les communautés publiques",
+    "searchPlaceholder": "Rechercher des communautés...",
+    "noCommunitiesYet": "Vous n'avez encore rejoint aucune communauté.",
+    "members_one": "{{count}} membre",
+    "members_other": "{{count}} membres",
+    "private": "Privée",
+    "public": "Publique",
+    "inviteCode": "Code d'invitation",
+    "inviteCodeHelp": "Partagez ce code pour que d'autres puissent rejoindre.",
+    "regenerateInviteCode": "Regénérer le code",
+    "form": {
+      "name": "Nom",
+      "description": "Description",
+      "descriptionPlaceholder": "De quoi parle cette communauté ?",
+      "visibility": "Visibilité",
+      "create": "Créer la communauté",
+      "creating": "Création en cours...",
+      "nameRequired": "Veuillez saisir un nom."
+    },
+    "join": {
+      "codePlaceholder": "Saisissez le code d'invitation",
+      "submit": "Rejoindre",
+      "joining": "Adhésion en cours...",
+      "joinPublic": "Rejoindre la communauté"
+    },
+    "role": {
+      "OWNER": "Propriétaire",
+      "ADMIN": "Administrateur",
+      "MEMBER": "Membre"
+    },
+    "postRide": "Proposer un trajet",
+    "rides": "Trajets proposés",
+    "membersTab": "Membres"
+  },
+  "ride": {
+    "from": "Départ",
+    "to": "Arrivée",
+    "date": "Date",
+    "time": "Heure",
+    "seats": "Places",
+    "seatsAvailable_one": "{{count}} place disponible",
+    "seatsAvailable_other": "{{count}} places disponibles",
+    "noSeatsLeft": "Complet",
+    "notes": "Notes",
+    "notesPlaceholder": "Toute information utile pour les passagers (point de rendez-vous, espace bagages, etc.)",
+    "filter": {
+      "origin": "Ville de départ",
+      "destination": "Ville d'arrivée",
+      "date": "Date",
+      "clear": "Effacer les filtres",
+      "includePast": "Inclure les trajets passés"
+    },
+    "noRidesFound": "Aucun trajet ne correspond encore à votre recherche.",
+    "postedBy": "Publié par {{name}}",
+    "form": {
+      "title": "Proposer un trajet",
+      "submit": "Publier le trajet",
+      "submitting": "Publication en cours...",
+      "seatsTotal": "Places disponibles",
+      "cancel": "Annuler le trajet",
+      "cancelConfirm": "Annuler ce trajet ? Les passagers ayant réservé une place seront notifiés.",
+      "sameCityError": "La ville de départ et la ville d'arrivée doivent être différentes.",
+      "success": "Votre trajet a été publié."
+    },
+    "status": {
+      "ACTIVE": "Actif",
+      "CANCELLED": "Annulé"
+    },
+    "past": "Passé"
+  },
+  "booking": {
+    "requestSeat": "Demander une place",
+    "seatsRequested": "Places demandées",
+    "messageOptional": "Message (facultatif)",
+    "messagePlaceholder": "Quelque chose que le conducteur devrait savoir ?",
+    "submit": "Envoyer la demande",
+    "submitting": "Envoi en cours...",
+    "fullyBooked": "Ce trajet est complet.",
+    "yourRequest": "Votre demande",
+    "status": {
+      "PENDING": "En attente",
+      "ACCEPTED": "Acceptée",
+      "DECLINED": "Refusée",
+      "CANCELLED": "Annulée"
+    },
+    "viewConversation": "Voir la conversation",
+    "cancelRequest": "Annuler la demande",
+    "requestAgain": "Redemander",
+    "requestsFromRiders": "Demandes des passagers",
+    "noRequestsYet": "Aucune demande pour l'instant.",
+    "accept": "Accepter",
+    "decline": "Refuser",
+    "seatsRequestedLabel": "{{count}} place(s) demandée(s)"
+  },
+  "messaging": {
+    "noConversationsYet": "Aucune conversation pour l'instant.",
+    "typeMessage": "Écrivez un message...",
+    "send": "Envoyer",
+    "backToInbox": "Retour à la messagerie"
+  },
+  "notification": {
+    "empty": "Aucune notification pour l'instant.",
+    "markAllRead": "Tout marquer comme lu",
+    "NEW_MESSAGE": "{{senderName}} vous a envoyé un message : \"{{preview}}\"",
+    "BOOKING_REQUEST_RECEIVED": "{{requesterName}} a demandé {{seatsRequested}} place(s) pour votre trajet",
+    "BOOKING_REQUEST_ACCEPTED": "{{driverName}} a accepté votre demande",
+    "BOOKING_REQUEST_DECLINED": "{{driverName}} a refusé votre demande",
+    "NEW_MATCHING_RIDE_OFFER": "Un nouveau trajet de {{originCity}} à {{destinationCity}} le {{date}} correspond à votre alerte"
+  },
+  "alert": {
+    "title": "Alertes de recherche enregistrées",
+    "subtitle": "Recevez une notification par e-mail et dans l'application lorsqu'un nouveau trajet correspond.",
+    "createAlert": "Créer une alerte",
+    "form": {
+      "community": "Communauté",
+      "origin": "Ville de départ (facultatif)",
+      "destination": "Ville d'arrivée (facultatif)",
+      "date": "Date (facultatif)",
+      "submit": "Créer l'alerte",
+      "submitting": "Création en cours..."
+    },
+    "noAlertsYet": "Vous n'avez pas encore créé d'alerte.",
+    "anyCity": "Toute ville",
+    "anyDate": "Toute date",
+    "active": "Active",
+    "paused": "En pause",
+    "pause": "Mettre en pause",
+    "resume": "Réactiver",
+    "delete": "Supprimer"
+  }
+}

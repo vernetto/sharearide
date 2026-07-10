@@ -1,0 +1,166 @@
+{
+  "app": {
+    "name": "ShareARide"
+  },
+  "nav": {
+    "communities": "Communities",
+    "inbox": "Postfach",
+    "alerts": "Suchaufträge",
+    "notifications": "Benachrichtigungen",
+    "profile": "Profil",
+    "logout": "Abmelden"
+  },
+  "auth": {
+    "loginTitle": "Willkommen bei ShareARide",
+    "loginSubtitle": "Melde dich an, um Fahrten in deiner Community zu finden oder anzubieten.",
+    "loginWithGoogle": "Mit Google anmelden",
+    "loginError": "Anmeldung fehlgeschlagen. Bitte versuche es erneut."
+  },
+  "common": {
+    "loading": "Wird geladen...",
+    "error": "Etwas ist schiefgelaufen.",
+    "retry": "Erneut versuchen",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "confirm": "Bestätigen",
+    "close": "Schließen",
+    "back": "Zurück",
+    "seeMore": "Mehr anzeigen",
+    "language": "Sprache"
+  },
+  "community": {
+    "myCommunities": "Meine Communities",
+    "createCommunity": "Community erstellen",
+    "joinWithCode": "Mit Einladungscode beitreten",
+    "browsePublic": "Öffentliche Communities durchsuchen",
+    "searchPlaceholder": "Communities suchen...",
+    "noCommunitiesYet": "Du bist noch keiner Community beigetreten.",
+    "members_one": "{{count}} Mitglied",
+    "members_other": "{{count}} Mitglieder",
+    "private": "Privat",
+    "public": "Öffentlich",
+    "inviteCode": "Einladungscode",
+    "inviteCodeHelp": "Teile diesen Code, damit andere beitreten können.",
+    "regenerateInviteCode": "Code neu generieren",
+    "form": {
+      "name": "Name",
+      "description": "Beschreibung",
+      "descriptionPlaceholder": "Worum geht es in dieser Community?",
+      "visibility": "Sichtbarkeit",
+      "create": "Community erstellen",
+      "creating": "Wird erstellt...",
+      "nameRequired": "Bitte gib einen Namen ein."
+    },
+    "join": {
+      "codePlaceholder": "Einladungscode eingeben",
+      "submit": "Beitreten",
+      "joining": "Trete bei...",
+      "joinPublic": "Community beitreten"
+    },
+    "role": {
+      "OWNER": "Inhaber",
+      "ADMIN": "Admin",
+      "MEMBER": "Mitglied"
+    },
+    "postRide": "Fahrt anbieten",
+    "rides": "Fahrtangebote",
+    "membersTab": "Mitglieder"
+  },
+  "ride": {
+    "from": "Von",
+    "to": "Nach",
+    "date": "Datum",
+    "time": "Uhrzeit",
+    "seats": "Sitzplätze",
+    "seatsAvailable_one": "{{count}} Sitzplatz verfügbar",
+    "seatsAvailable_other": "{{count}} Sitzplätze verfügbar",
+    "noSeatsLeft": "Ausgebucht",
+    "notes": "Notizen",
+    "notesPlaceholder": "Alles, was Mitfahrer wissen sollten (Treffpunkt, Gepäckplatz usw.)",
+    "filter": {
+      "origin": "Startort",
+      "destination": "Zielort",
+      "date": "Datum",
+      "clear": "Filter zurücksetzen",
+      "includePast": "Vergangene Fahrten einbeziehen"
+    },
+    "noRidesFound": "Noch keine passenden Fahrtangebote gefunden.",
+    "postedBy": "Veröffentlicht von {{name}}",
+    "form": {
+      "title": "Fahrtangebot erstellen",
+      "submit": "Fahrtangebot veröffentlichen",
+      "submitting": "Wird veröffentlicht...",
+      "seatsTotal": "Verfügbare Sitzplätze",
+      "cancel": "Fahrtangebot stornieren",
+      "cancelConfirm": "Dieses Fahrtangebot stornieren? Mitfahrer mit gebuchtem Sitzplatz werden benachrichtigt.",
+      "sameCityError": "Start- und Zielort müssen unterschiedlich sein.",
+      "success": "Dein Fahrtangebot wurde veröffentlicht."
+    },
+    "status": {
+      "ACTIVE": "Aktiv",
+      "CANCELLED": "Storniert"
+    },
+    "past": "Vergangen"
+  },
+  "booking": {
+    "requestSeat": "Sitzplatz anfragen",
+    "seatsRequested": "Angefragte Sitzplätze",
+    "messageOptional": "Nachricht (optional)",
+    "messagePlaceholder": "Gibt es etwas, das der Fahrer wissen sollte?",
+    "submit": "Anfrage senden",
+    "submitting": "Wird gesendet...",
+    "fullyBooked": "Diese Fahrt ist ausgebucht.",
+    "yourRequest": "Deine Anfrage",
+    "status": {
+      "PENDING": "Ausstehend",
+      "ACCEPTED": "Angenommen",
+      "DECLINED": "Abgelehnt",
+      "CANCELLED": "Storniert"
+    },
+    "viewConversation": "Unterhaltung ansehen",
+    "cancelRequest": "Anfrage stornieren",
+    "requestAgain": "Erneut anfragen",
+    "requestsFromRiders": "Anfragen von Mitfahrern",
+    "noRequestsYet": "Noch keine Anfragen.",
+    "accept": "Annehmen",
+    "decline": "Ablehnen",
+    "seatsRequestedLabel": "{{count}} Sitzplatz/Sitzplätze angefragt"
+  },
+  "messaging": {
+    "noConversationsYet": "Noch keine Unterhaltungen.",
+    "typeMessage": "Nachricht eingeben...",
+    "send": "Senden",
+    "backToInbox": "Zurück zum Postfach"
+  },
+  "notification": {
+    "empty": "Noch keine Benachrichtigungen.",
+    "markAllRead": "Alle als gelesen markieren",
+    "NEW_MESSAGE": "{{senderName}} hat dir eine Nachricht geschickt: \"{{preview}}\"",
+    "BOOKING_REQUEST_RECEIVED": "{{requesterName}} hat {{seatsRequested}} Sitzplatz/Sitzplätze für deine Fahrt angefragt",
+    "BOOKING_REQUEST_ACCEPTED": "{{driverName}} hat deine Anfrage angenommen",
+    "BOOKING_REQUEST_DECLINED": "{{driverName}} hat deine Anfrage abgelehnt",
+    "NEW_MATCHING_RIDE_OFFER": "Neue Fahrt von {{originCity}} nach {{destinationCity}} am {{date}} passt zu deinem Suchauftrag"
+  },
+  "alert": {
+    "title": "Gespeicherte Suchaufträge",
+    "subtitle": "Erhalte eine E-Mail- und In-App-Benachrichtigung, wenn ein neues Fahrtangebot passt.",
+    "createAlert": "Suchauftrag erstellen",
+    "form": {
+      "community": "Community",
+      "origin": "Startort (optional)",
+      "destination": "Zielort (optional)",
+      "date": "Datum (optional)",
+      "submit": "Suchauftrag erstellen",
+      "submitting": "Wird erstellt..."
+    },
+    "noAlertsYet": "Du hast noch keine Suchaufträge erstellt.",
+    "anyCity": "Beliebiger Ort",
+    "anyDate": "Beliebiges Datum",
+    "active": "Aktiv",
+    "paused": "Pausiert",
+    "pause": "Pausieren",
+    "resume": "Fortsetzen",
+    "delete": "Löschen"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "app": {
+    "name": "ShareARide"
+  },
+  "nav": {
+    "communities": "Community",
+    "inbox": "Posta in arrivo",
+    "alerts": "Avvisi",
+    "notifications": "Notifiche",
+    "profile": "Profilo",
+    "logout": "Esci"
+  },
+  "auth": {
+    "loginTitle": "Benvenuto su ShareARide",
+    "loginSubtitle": "Accedi per trovare o offrire un passaggio nella tua community.",
+    "loginWithGoogle": "Accedi con Google",
+    "loginError": "Impossibile accedere. Riprova."
+  },
+  "common": {
+    "loading": "Caricamento...",
+    "error": "Qualcosa è andato storto.",
+    "retry": "Riprova",
+    "save": "Salva",
+    "cancel": "Annulla",
+    "delete": "Elimina",
+    "confirm": "Conferma",
+    "close": "Chiudi",
+    "back": "Indietro",
+    "seeMore": "Vedi altro",
+    "language": "Lingua"
+  },
+  "community": {
+    "myCommunities": "Le mie community",
+    "createCommunity": "Crea community",
+    "joinWithCode": "Unisciti con codice di invito",
+    "browsePublic": "Sfoglia community pubbliche",
+    "searchPlaceholder": "Cerca community...",
+    "noCommunitiesYet": "Non hai ancora fatto parte di nessuna community.",
+    "members_one": "{{count}} membro",
+    "members_other": "{{count}} membri",
+    "private": "Privata",
+    "public": "Pubblica",
+    "inviteCode": "Codice di invito",
+    "inviteCodeHelp": "Condividi questo codice per far unire altre persone.",
+    "regenerateInviteCode": "Rigenera codice",
+    "form": {
+      "name": "Nome",
+      "description": "Descrizione",
+      "descriptionPlaceholder": "Di cosa parla questa community?",
+      "visibility": "Visibilità",
+      "create": "Crea community",
+      "creating": "Creazione in corso...",
+      "nameRequired": "Inserisci un nome."
+    },
+    "join": {
+      "codePlaceholder": "Inserisci il codice di invito",
+      "submit": "Unisciti",
+      "joining": "Unione in corso...",
+      "joinPublic": "Unisciti alla community"
+    },
+    "role": {
+      "OWNER": "Proprietario",
+      "ADMIN": "Amministratore",
+      "MEMBER": "Membro"
+    },
+    "postRide": "Pubblica un passaggio",
+    "rides": "Passaggi disponibili",
+    "membersTab": "Membri"
+  },
+  "ride": {
+    "from": "Da",
+    "to": "A",
+    "date": "Data",
+    "time": "Ora",
+    "seats": "Posti",
+    "seatsAvailable_one": "{{count}} posto disponibile",
+    "seatsAvailable_other": "{{count}} posti disponibili",
+    "noSeatsLeft": "Al completo",
+    "notes": "Note",
+    "notesPlaceholder": "Dettagli utili per chi viaggia (punto d'incontro, spazio bagagli, ecc.)",
+    "filter": {
+      "origin": "Città di partenza",
+      "destination": "Città di destinazione",
+      "date": "Data",
+      "clear": "Cancella filtri",
+      "includePast": "Includi passaggi passati"
+    },
+    "noRidesFound": "Nessun passaggio corrisponde ancora alla tua ricerca.",
+    "postedBy": "Pubblicato da {{name}}",
+    "form": {
+      "title": "Pubblica un passaggio",
+      "submit": "Pubblica passaggio",
+      "submitting": "Pubblicazione in corso...",
+      "seatsTotal": "Posti disponibili",
+      "cancel": "Annulla passaggio",
+      "cancelConfirm": "Annullare questo passaggio? I passeggeri con un posto prenotato verranno avvisati.",
+      "sameCityError": "La città di partenza e di destinazione devono essere diverse.",
+      "success": "Il tuo passaggio è stato pubblicato."
+    },
+    "status": {
+      "ACTIVE": "Attivo",
+      "CANCELLED": "Annullato"
+    },
+    "past": "Passato"
+  },
+  "booking": {
+    "requestSeat": "Richiedi un posto",
+    "seatsRequested": "Posti richiesti",
+    "messageOptional": "Messaggio (facoltativo)",
+    "messagePlaceholder": "C'è qualcosa che l'autista dovrebbe sapere?",
+    "submit": "Invia richiesta",
+    "submitting": "Invio in corso...",
+    "fullyBooked": "Questo passaggio è al completo.",
+    "yourRequest": "La tua richiesta",
+    "status": {
+      "PENDING": "In attesa",
+      "ACCEPTED": "Accettata",
+      "DECLINED": "Rifiutata",
+      "CANCELLED": "Annullata"
+    },
+    "viewConversation": "Vedi conversazione",
+    "cancelRequest": "Annulla richiesta",
+    "requestAgain": "Richiedi di nuovo",
+    "requestsFromRiders": "Richieste dei passeggeri",
+    "noRequestsYet": "Nessuna richiesta ancora.",
+    "accept": "Accetta",
+    "decline": "Rifiuta",
+    "seatsRequestedLabel": "{{count}} posto/i richiesto/i"
+  },
+  "messaging": {
+    "noConversationsYet": "Nessuna conversazione ancora.",
+    "typeMessage": "Scrivi un messaggio...",
+    "send": "Invia",
+    "backToInbox": "Torna alla posta in arrivo"
+  },
+  "notification": {
+    "empty": "Nessuna notifica ancora.",
+    "markAllRead": "Segna tutte come lette",
+    "NEW_MESSAGE": "{{senderName}} ti ha inviato un messaggio: \"{{preview}}\"",
+    "BOOKING_REQUEST_RECEIVED": "{{requesterName}} ha richiesto {{seatsRequested}} posto/i per il tuo passaggio",
+    "BOOKING_REQUEST_ACCEPTED": "{{driverName}} ha accettato la tua richiesta",
+    "BOOKING_REQUEST_DECLINED": "{{driverName}} ha rifiutato la tua richiesta",
+    "NEW_MATCHING_RIDE_OFFER": "Un nuovo passaggio da {{originCity}} a {{destinationCity}} il {{date}} corrisponde al tuo avviso"
+  },
+  "alert": {
+    "title": "Avvisi di ricerca salvati",
+    "subtitle": "Ricevi una notifica via email e in-app quando un nuovo passaggio corrisponde ai tuoi criteri.",
+    "createAlert": "Crea avviso",
+    "form": {
+      "community": "Community",
+      "origin": "Città di partenza (facoltativo)",
+      "destination": "Città di destinazione (facoltativo)",
+      "date": "Data (facoltativo)",
+      "submit": "Crea avviso",
+      "submitting": "Creazione in corso..."
+    },
+    "noAlertsYet": "Non hai ancora creato nessun avviso.",
+    "anyCity": "Qualsiasi città",
+    "anyDate": "Qualsiasi data",
+    "active": "Attivo",
+    "paused": "In pausa",
+    "pause": "Metti in pausa",
+    "resume": "Riattiva",
+    "delete": "Elimina"
+  }
+}
